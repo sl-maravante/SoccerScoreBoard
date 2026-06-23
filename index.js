@@ -3,6 +3,28 @@ let awayPointsText= document.getElementById("away-points-text")
 let pointCounterHome=0;
 let pointCounterAway=0;
 
+let totalSeconds = 0;
+        const display = document.getElementById('stopwatch');
+
+        function updateStopwatch() {
+            totalSeconds++;
+            
+            // Calculate minutes and seconds
+            let minutes = Math.floor(totalSeconds / 60);
+            let seconds = totalSeconds % 60;
+
+            // Pad single digits with a leading zero
+            let formattedMinutes = String(minutes).padStart(2, '0');
+            let formattedSeconds = String(seconds).padStart(2, '0');
+
+            // Update display
+            display.textContent = `${formattedMinutes}:${formattedSeconds}`;
+        }
+
+        // Run the update function every 1 second (1000 milliseconds)
+        const timerInterval = setInterval(updateStopwatch, 1000);
+
+
 function add1PointsToHome(){
   pointCounterHome+=1;
   homePointsText.textContent=pointCounterHome
@@ -50,6 +72,8 @@ function newGame(){
   homePointsText.textContent=pointCounterHome
   homePointsText.classList.remove('highlighted')
  awayPointsText.classList.remove('highlighted')
+ totalSeconds = 0;
+        const display = document.getElementById('stopwatch');
 }
 
 function highLightScore(){
