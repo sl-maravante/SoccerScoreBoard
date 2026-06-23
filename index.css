@@ -76,3 +76,18 @@ margin: 3px;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
   transition: all 0.3s ease; /* Smooth transition */
 }
+
+.timer-display{
+border-radius: 5px;
+font-family: Cursed Timer ULiL;
+font-weight: 400;
+font-size: 60px;
+text-align: center;
+color: #F94F6D;
+margin-top: 0px;
+margin-bottom: 10px;
+width: 155;
+height: 120;
+top: 125px;
+left: 82px;
+}
