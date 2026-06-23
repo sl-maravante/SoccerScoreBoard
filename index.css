@@ -1,0 +1,78 @@
+
+
+body{
+    margin:0;
+    text-align: center;
+}
+.main{
+  background: #1B244A;
+}
+
+.conatiner{
+  
+    display:flex;
+    justify-content: space-around;
+    margin-left: 50px;
+    margin-right: 50px;
+    margin-top: 30px;
+    padding-bottom: 30px;
+}
+
+#board-title-home,#board-title-away{
+font-family: Verdana;
+font-weight: 700;
+font-size: 40px;
+text-align: center;
+color: #EEEEEE;
+margin-bottom: 10px;
+}
+
+#home-points-text,#away-points-text{
+border-radius: 5px;
+background: #080001;
+font-family: Cursed Timer ULiL;
+font-weight: 400;
+font-size: 90px;
+text-align: center;
+color: #F94F6D;
+margin-top: 0px;
+margin-bottom: 10px;
+width: 155;
+height: 120;
+top: 125px;
+left: 82px;
+}
+
+button{
+height: 45;
+top: 271px;
+left: 337px;
+border-radius: 5px ;
+text-align: center;
+background: #1B244A;
+color: #9AABD8;
+width:100%;
+border: 2px solid #9AABD8;
+margin: 3px;
+}
+
+.button-container{
+    display: flex;
+}
+
+#new_game{
+    width:200px;
+    font-style:italic;
+    font-weight: bold;
+    font-size: 30px;
+     font-family: sans-serif;
+     margin-top: 10px;
+     color: #EEEEEE;
+}
+
+.highlighted {
+  background-color: #ffe066; /* Light yellow highlight */
+  border: 2px solid #e0a916;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease; /* Smooth transition */
+}
