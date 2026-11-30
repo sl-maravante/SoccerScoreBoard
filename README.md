@@ -2,6 +2,9 @@
 A lightweight, interactive scoreboard built with HTML, CSS, and vanilla JavaScript. It allows users to track scores for Home and Away teams, view an elapsed game timer, and start a new game.
 This project focuses on fundamental front-end development skills: DOM manipulation, event handling, conditional logic, and updating the interface in response to user actions.
 
+**
+Live demo run : https://soccerscoretrack.netlify.app**
+
 **Features**
 - Two-team score tracking — Displays separate scores for Home and Away.
 - Flexible score updates — Add 1, 2, or 3 points to either team using on-screen buttons.
